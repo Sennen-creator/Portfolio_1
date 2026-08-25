@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Portfolio professionnel de Fitahiana Sennen Ranjalahy."
+  >
+
+  <meta
+    name="author"
+    content="Fitahiana Sennen Ranjalahy"
+  >
+
+  <meta name="theme-color" content="#0b0f19">
+
+  <title>Fitahiana Sennen Ranjalahy — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    :root {
+      --bg: #080b12;
+      --bg-secondary: #0d111c;
+      --card: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(255, 255, 255, 0.075);
+      --text: #f5f7fb;
+      --muted: #9aa4b5;
+      --primary: #6c63ff;
+      --primary-light: #8b84ff;
+      --border: rgba(255, 255, 255, 0.09);
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      --radius: 22px;
+      --max-width: 1150px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    html {
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background:
+        radial-gradient(
+          circle at 80% 10%,
+          rgba(108, 99, 255, 0.14),
+          transparent 30%
+        ),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
+      margin: auto;
+    }
+
+    /* =========================
+       HEADER
+    ========================== */
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8, 11, 18, 0.78);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid transparent;
+      transition: 0.3s ease;
+    }
+
+    header.scrolled {
+      border-color: var(--border);
+    }
+
+    nav {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .logo span {
+      color: var(--primary-light);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: 0.25s;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 1.7rem;
+      cursor: pointer;
+    }
+
+    /* =========================
+       HERO
+    ========================== */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: rgba(108, 99, 255, 0.13);
+      filter: blur(100px);
+      border-radius: 50%;
+      top: 20%;
+      right: -150px;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--primary-light);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 0.78rem;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 7vw, 5.8rem);
+      line-height: 0.98;
+      letter-spacing: -0.065em;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: var(--primary-light);
+    }
+
+    .hero-text {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 650px;
+      margin-bottom: 35px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 21px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: 0.25s ease;
+      border: 1px solid var(--border);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(108, 99, 255, 0.3);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.09);
+      transform: translateY(-2px);
+    }
+
+    .profile-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile {
+      position: relative;
+      width: min(360px, 75vw);
+      aspect-ratio: 1;
+    }
+
+    .profile::before {
+      content: "";
+      position: absolute;
+      inset: -12px;
+      border: 1px solid rgba(108, 99, 255, 0.35);
+      border-radius: 50%;
+      animation: pulse 4s infinite;
+    }
+
+    .profile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 8px solid rgba(255,255,255,0.06);
+      box-shadow: var(--shadow);
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 0.6;
+      }
+      50% {
+        transform: scale(1.05);
+        opacity: 0.15;
+      }
+    }
+
+    /* =========================
+       SECTIONS
+    ========================== */
+
+    section {
+      padding: 110px 0;
+    }
+
+    .section-header {
+      margin-bottom: 50px;
+      max-width: 700px;
+    }
+
+    .section-label {
+      color: var(--primary-light);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      font-size: 0.76rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: -0.05em;
+      line-height: 1.1;
+    }
+
+    .section-description {
+      color: var(--muted);
+      margin-top: 15px;
+    }
+
+    /* =========================
+       ABOUT
+    ========================== */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      background: var(--card-hover);
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    /* =========================
+       SKILLS
+    ========================== */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .skill {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--card);
+    }
+
+    .skill strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .skill span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* =========================
+       PORTFOLIO
+    ========================== */
+
+    .portfolio-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .portfolio-preview {
+      min-height: 380px;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(108,99,255,0.8),
+          rgba(30,35,55,0.8)
+        );
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .portfolio-preview-inner {
+      text-align: center;
+    }
+
+    .portfolio-preview-inner .icon {
+      font-size: 4rem;
+      margin-bottom: 15px;
+    }
+
+    .portfolio-info {
+      padding: 45px;
+    }
+
+    .portfolio-info h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    .portfolio-info p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 30px;
+    }
+
+    .tag {
+      padding: 7px 11px;
+      background: rgba(108,99,255,0.12);
+      border: 1px solid rgba(108,99,255,0.25);
+      color: #b9b5ff;
+      border-radius: 999px;
+      font-size: 0.78rem;
+    }
+
+    /* =========================
+       CONTACT
+    ========================== */
+
+    .contact {
+      text-align: center;
+      padding-bottom: 130px;
+    }
+
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      padding: 60px 35px;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(108,99,255,0.14),
+          rgba(255,255,255,0.035)
+        );
+      border: 1px solid var(--border);
+      border-radius: 28px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      max-width: 550px;
+      margin: 18px auto 30px;
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .socials {
+      display: flex;
+      gap: 18px;
+    }
+
+    .socials a:hover {
+      color: white;
+    }
+
+    /* =========================
+       REVEAL ANIMATION
+    ========================== */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================
+       MOBILE
+    ========================== */
+
+    @media (max-width: 850px) {
+
+      .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #0a0e17;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 25px;
+        gap: 18px;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .profile-wrapper {
+        order: -1;
+      }
+
+      .profile {
+        width: 240px;
+      }
+
+      .about-grid,
+      .portfolio-card {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .portfolio-preview {
+        min-height: 260px;
+      }
+    }
+
+    @media (max-width: 550px) {
+
+      section {
+        padding: 80px 0;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card,
+      .portfolio-info {
+        padding: 25px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================== -->
+
+  <header id="header">
+    <div class="container">
+      <nav>
+
+        <a href="#accueil" class="logo">
+          Sennen<span>.</span>
+        </a>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- =========================
+       HERO
+  ========================== -->
+
+  <main>
+
+    <section class="hero" id="accueil">
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <div class="reveal">
+
+            <div class="eyebrow">
+              Portfolio professionnel
+            </div>
+
+            <h1>
+              Fitahiana<br>
+              <span>Sennen Ranjalahy.</span>
+            </h1>
+
+            <p class="hero-text">
+              Bienvenue sur mon portfolio professionnel.
+              Découvrez mon parcours, mes compétences,
+              mes réalisations et mon profil professionnel.
+            </p>
+
+            <div class="buttons">
+
+              <a
+                href="#portfolio"
+                class="btn btn-primary"
+              >
+                Découvrir mon portfolio →
+              </a>
+
+              <a
+                href="Portfolio Professionnel Vertical — FITAHIANA SENNEN RANJALAHY (1).pdf"
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noopener"
+              >
+                Voir mon CV / Portfolio
+              </a>
+
+            </div>
+
+          </div>
+
+          <div class="profile-wrapper reveal">
+
+            <div class="profile">
+
+              <img
+                src="received_872434080547481.jpg"
+                alt="Photo de Fitahiana Sennen Ranjalahy"
+                loading="eager"
+              >
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+
+    <section id="apropos">
+
+      <div class="container">
+
+        <div class="section-header reveal">
+
+          <div class="section-label">
+            À propos
+          </div>
+
+          <h2>
+            Un profil professionnel,
+            une ambition concrète.
+          </h2>
+
+          <p class="section-description">
+            Cette section présente mon parcours, ma personnalité
+            professionnelle et les domaines dans lesquels je souhaite
+            développer mes compétences.
+          </p>
+
+        </div>
+
+        <div class="about-grid">
+
+          <article class="card reveal">
+
+            <h3>Mon profil</h3>
+
+            <p>
+              Je suis Fitahiana Sennen Ranjalahy.
+              Ce portfolio présente mon parcours professionnel,
+              mes compétences et mes différentes réalisations.
+            </p>
+
+          </article>
+
+          <article class="card reveal">
+
+            <h3>Mon objectif</h3>
+
+            <p>
+              Mettre mes compétences au service de projets
+              ambitieux, continuer à progresser et construire
+              des expériences professionnelles solides.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         COMPETENCES
+    ========================== -->
+
+    <section id="competences">
+
+      <div class="container">
+
+        <div class="section-header reveal">
+
+          <div class="section-label">
+            Compétences
+          </div>
+
+          <h2>
+            Mes domaines de compétences.
+          </h2>
+
+          <p class="section-description">
+            Les compétences présentées ci-dessous peuvent être
+            personnalisées directement dans ce fichier selon
+            ton parcours exact.
+          </p>
+
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill reveal">
+            <strong>Compétences professionnelles</strong>
+            <span>Organisation · Communication · Travail en équipe</span>
+          </div>
+
+          <div class="skill reveal">
+            <strong>Outils numériques</strong>
+            <span>Environnement numérique · Outils bureautiques</span>
+          </div>
+
+          <div class="skill reveal">
+            <strong>Gestion de projet</strong>
+            <span>Organisation · Planification · Suivi</span>
+          </div>
+
+          <div class="skill reveal">
+            <strong>Communication</strong>
+            <span>Communication professionnelle · Présentation</span>
+          </div>
+
+          <div class="skill reveal">
+            <strong>Adaptabilité</strong>
+            <span>Apprentissage · Autonomie · Résolution de problèmes</span>
+          </div>
+
+          <div class="skill reveal">
+            <strong>Développement professionnel</strong>
+            <span>Formation continue · Amélioration constante</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         PORTFOLIO
+    ========================== -->
+
+    <section id="portfolio">
+
+      <div class="container">
+
+        <div class="section-header reveal">
+
+          <div class="section-label">
+            Portfolio
+          </div>
+
+          <h2>
+            Mon portfolio professionnel.
+          </h2>
+
+          <p class="section-description">
+            Retrouvez ici mon document professionnel complet.
+          </p>
+
+        </div>
+
+        <div class="card portfolio-card reveal">
+
+          <div class="portfolio-preview">
+
+            <div class="portfolio-preview-inner">
+
+              <div class="icon">📄</div>
+
+              <h3>Portfolio professionnel</h3>
+
+              <p>
+                FITAHIANA SENNEN RANJALAHY
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="portfolio-info">
+
+            <h3>
+              Portfolio professionnel
+            </h3>
+
+            <p>
+              Consultez mon portfolio complet au format PDF
+              pour découvrir mon parcours, mes expériences,
+              mes compétences et mes informations professionnelles.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Portfolio</span>
+              <span class="tag">CV</span>
+              <span class="tag">Profil professionnel</span>
+            </div>
+
+            <div class="buttons">
+
+              <a
+                href="Portfolio Professionnel Vertical — FITAHIANA SENNEN RANJALAHY (1).pdf"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+              >
+                Ouvrir le portfolio
+              </a>
+
+              <a
+                href="Portfolio Professionnel Vertical — FITAHIANA SENNEN RANJALAHY (1).pdf"
+                download
+                class="btn btn-secondary"
+              >
+                Télécharger
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section class="contact" id="contact">
+
+      <div class="container">
+
+        <div class="contact-box reveal">
+
+          <div class="section-label">
+            Contact
+          </div>
+
+          <h2>
+            Construisons quelque chose ensemble.
+          </h2>
+
+          <p>
+            Pour toute opportunité professionnelle,
+            collaboration ou demande d'information,
+            vous pouvez me contacter directement.
+          </p>
+
+          <div class="buttons">
+
+            <!-- REMPLACER L'EMAIL PAR TON VRAI EMAIL -->
+
+            <a
+              href="mailto:TON-EMAIL@exemple.com"
+              class="btn btn-primary"
+            >
+              ✉ Me contacter
+            </a>
+
+            <a
+              href="https://github.com/Sennen-creator"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              GitHub
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-content">
+
+        <p>
+          © <span id="year"></span>
+          Fitahiana Sennen Ranjalahy.
+          Tous droits réservés.
+        </p>
+
+        <div class="socials">
+
+          <a
+            href="https://github.com/Sennen-creator"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+
+  <script>
+
+    /* Menu mobile */
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuBtn.setAttribute(
+        "aria-expanded",
+        isOpen
+      );
+
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+
+    });
+
+
+    /* Fermer le menu après clic */
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+      link.addEventListener("click", () => {
+
+        navLinks.classList.remove("active");
+
+        menuBtn.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        menuBtn.textContent = "☰";
+
+      });
+
+    });
+
+
+    /* Header au scroll */
+
+    const header = document.getElementById("header");
+
+    window.addEventListener("scroll", () => {
+
+      if (window.scrollY > 30) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+
+    }, { passive: true });
+
+
+    /* Animations d'apparition */
+
+    const revealElements =
+      document.querySelectorAll(".reveal");
+
+    const observer =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("visible");
+
+              observer.unobserve(entry.target);
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.12
+        }
+      );
+
+    revealElements.forEach(element => {
+      observer.observe(element);
+    });
+
+
+    /* Année automatique */
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+  </script>
+
+</body>
+</html>
